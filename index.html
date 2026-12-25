@@ -1,0 +1,42 @@
+<!doctype html><html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>رادار Bay Area</title>
+<meta name="theme-color" content="#12355b"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#eef3f6;--ink:#12283d;--card:#fff;--sea:#12355b;--flag:#c8432b}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1a27;--ink:#e6eef5;--card:#152638;--flag:#ff7a5c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.9 Vazirmatn,Tahoma,sans-serif}
+header{background:var(--sea);color:#fff;padding:24px 16px;border-bottom:5px solid var(--flag)}
+h1,header p{margin:0}main,header>div{max-width:640px;margin:auto}main{padding:16px}
+input,button{font:inherit;color:inherit;background:var(--card);border:1px solid #8aa;border-radius:8px;padding:6px 12px}
+input{width:100%;box-sizing:border-box}nav{display:flex;gap:8px;margin:12px 0}
+button[aria-pressed=true]{background:var(--flag);color:var(--bg)}
+article{background:var(--card);border-radius:12px;padding:16px;margin-bottom:12px}
+h2{margin:0;font-size:1.2rem}summary{cursor:pointer;color:var(--flag)}h3{font-size:1rem;margin:12px 0 0}p{margin:4px 0}a{color:inherit}
+</style></head><body>
+<header><div><h1>رادار Bay Area</h1><p>ایده‌های جاه‌طلبانه، از نگاه برنامه‌نویس فول‌استک</p></div></header>
+<main><input id="q" type="search" placeholder="جستجو در گزارش‌ها" aria-label="جستجو">
+<nav><button id="all" aria-pressed="true">همه</button><button id="fav" aria-pressed="false">ذخیره‌شده‌ها</button></nav>
+<div id="list">در حال بارگذاری…</div></main>
+<script>
+const $=id=>document.getElementById(id);let data=[],onlyFav=false,saved=[];
+try{saved=JSON.parse(localStorage.getItem('saved'))||[]}catch{}
+const el=(t,x)=>{const e=document.createElement(t);if(x)e.textContent=x;return e};
+function render(){
+ const q=$('q').value.trim().toLowerCase();
+ const items=data.filter(r=>(!onlyFav||saved.includes(r.id))&&JSON.stringify(r).toLowerCase().includes(q));
+ $('list').replaceChildren(...items.map(r=>{
+  const a=el('article'),d=el('details'),b=el('button',saved.includes(r.id)?'حذف از ذخیره‌ها':'ذخیره'),l=el('a','منبع');
+  a.append(el('h2',r.title),el('p',r.date+' | مرحله: '+r.stage),el('p',r.what));
+  d.append(el('summary','گزارش کامل'));
+  for(const [h,k] of [['چرا جاه‌طلبانه است','why'],['ریسک','risk'],['برای فول‌استک','dev'],['تمرین آخر هفته','task'],['وضعیت تأیید','check']])d.append(el('h3',h),el('p',r[k]));
+  l.href=r.source;l.target='_blank';l.rel='noopener';d.append(l);
+  b.onclick=()=>{saved=saved.includes(r.id)?saved.filter(i=>i!==r.id):[...saved,r.id];try{localStorage.setItem('saved',JSON.stringify(saved))}catch{}render()};
+  a.append(d,b);return a}));
+ if(!items.length)$('list').textContent=onlyFav?'هنوز گزارشی ذخیره نکرده‌اید.':'گزارشی پیدا نشد.';
+}
+$('q').oninput=render;
+for(const id of ['all','fav'])$(id).onclick=()=>{onlyFav=id==='fav';$('all').setAttribute('aria-pressed',!onlyFav);$('fav').setAttribute('aria-pressed',onlyFav);render()};
+fetch('reports.json').then(r=>r.json()).then(j=>{data=j;render()}).catch(()=>$('list').textContent='گزارش‌ها بارگذاری نشد. اتصال اینترنت و فایل reports.json را بررسی کنید.');
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>

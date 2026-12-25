@@ -1,5 +1,57 @@
 [
  {
+  "id": "2026-12-25-10-1798231692417",
+  "date": "2026-12-25",
+  "title": "کشف تراشه‌های ممنوعه انویدیا در چین توسط بنیان‌گذار استارتاپ سان‌فرانسیسکویی",
+  "stage": "عملیاتی",
+  "what": "کشف تصادفی زنجیره تامین غیرقانونی تراشه‌های محدودشده انویدیا در چین توسط یک بنیان‌گذار استارتاپ در سان‌فرانسیسکو.",
+  "why": "نظارت بر محدودیت‌های صادراتی ایالات متحده بر فناوری‌های پیشرفته هوش مصنوعی.",
+  "risk": "خطر مواجهه با شبکه‌های قاچاق سازمان‌یافته و پیچیدگی‌های ژئوپلیتیک امنیت ملی.",
+  "dev": "توسعه‌دهندگان سیستم‌های توزیع و زنجیره تامین داده.",
+  "task": "بررسی مکانیزم‌های ردیابی قطعات الکترونیکی در بازارهای سیاه جهانی.",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR01HWG00dFNHWkJGdy14T0NYaXRqa2hIR2dRbGY1OEJFejNMVWhGdnlYNC1rN0Y0aDJLRldhTFNxeGhNTzRsTGhZYTZJNS1lR1otdDMtWk83N0pXMU11WjBvYlh6eDVhUW5HWHh0OUloSWJ5cWZHWkFsNV9zZXF5MlF2dldUMHpSYXFqSmpYMnhPQk9iX2Nzd0xzUW8wMGpHS05YYkRkY0k3aUZ1UWdRVw?oc=5"
+ },
+ {
+  "id": "2026-12-25-17-1798231692417",
+  "date": "2026-12-25",
+  "title": "استارتاپ مورد حمایت اریک ترامپ و طرح ربات‌های انسان‌نما در غزه",
+  "stage": "نامشخص",
+  "what": "بررسی ادعای اعزام ربات‌های انسان‌نما توسط یک استارتاپ مرتبط با چهره‌های سیاسی سیلیکون‌ولی به منطقه جنگی.",
+  "why": "استفاده از فناوری‌های خودمختار در محیط‌های پرتنش انسانی.",
+  "risk": "اخلاقیات شدید، احتمال سوءاستفاده نظامی از رباتیک و پیامدهای حقوق بین‌الملل.",
+  "dev": "مهندسان رباتیک و توسعه‌دهندگان هوش مصنوعی میدانی.",
+  "task": "تحلیل قابلیت‌های خودمختاری در ربات‌های انسان‌نما و محدودیت‌های برنامه‌نویسی آن‌ها.",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01cTZ6bE85UmhWRUxXVzl6WGRxUzM4eDNTNi12N2xHSGM0V0hKVjVvSTk5c29QYlBQOGJWdTllZVR6UFlMUVRjSzRkOFhacWMzblY0Z19keEFmcjRpWXR5c09WeGNvWDVjU1hfOEZrQW9XaW5hcUxEQ0Yxcw?oc=5"
+ },
+ {
+  "id": "2026-12-25-23-1798231692417",
+  "date": "2026-12-25",
+  "title": "پروژه Skydive شرکت OpenAI برای سفارش کالا با صوت",
+  "stage": "در حال توسعه",
+  "what": "سرویس صوتی جدید OpenAI که به کاربران اجازه می‌دهد خریدهای روزمره مانند صابون را با فرمان صوتی انجام دهند.",
+  "why": "تغییر رابط کاربری تجارت الکترونیک از گرافیکی به تعامل صوتی هوشمند.",
+  "risk": "نقص در تشخیص هویت دقیق برای تراکنش‌های مالی و حریم خصوصی در محیط‌های عمومی.",
+  "dev": "توسعه‌دهندگان مدل‌های زبانی بزرگ (LLM) و رابط‌های کاربری صوتی.",
+  "task": "یکپارچه‌سازی مدل‌های تشخیص گفتار با APIهای پرداخت ایمن.",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc2lVNjF2ejNmbW9HcjEtS1hiYjZNNkVsb293ekxSUGNpYnIwZ1RCOFZsSWM5UXV3b1p6cm5yclhQcDQ1LXBTWHd3cnZUM2h2SC1IZk00VTZKekRvdkZXTmhYMVNwOVVZZ3NiZGh6ckREWGkxeGRyRUFVZmlUTkgxNVc5SFVLcGtD?oc=5"
+ },
+ {
+  "id": "2026-12-25-27-1798231692417",
+  "date": "2026-12-25",
+  "title": "شورش بزرگان سیلیکون‌ولی علیه Anthropic و مدل Claude",
+  "stage": "در حال گذار",
+  "what": "واکنش منفی سرمایه‌گذاران و رهبران فناوری در سیلیکون‌ولی نسبت به شفافیت و اعتماد به شرکت Anthropic.",
+  "why": "تجدید نظر در مورد وابستگی به مدل‌های LLM بسته و مسائل حاکمیتی در شرکت‌های پیشرو هوش مصنوعی.",
+  "risk": "تزلزل در اعتماد بازار به استارتاپ‌های بزرگ هوش مصنوعی و تغییر استراتژی‌های سازمانی.",
+  "dev": "معماران مدل‌های هوش مصنوعی و مدیران زیرساخت.",
+  "task": "ارزیابی استراتژی‌های مهاجرت از مدل‌های انحصاری به مدل‌های متن‌باز (Open Source).",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSWdLRjI0M2xpQWswaWtfSlZCMy1nLW1KYXhDNmVIRlBYOEFKY0VlUU5McGFnakxyVHVUakRvOUprTkxDd3dyb0xWRjZGaTBSMU5YT3BUbkJxZXVDN3RVbWQ2V0RFdW1ZVUxiX0haYUZSX1BSVFVxVWtGcE9reVBpOW40QXdXengxR2t6MGFlYzRyYVpDVzFnMmVvbw?oc=5"
+ },
+ {
   "id": "2026-12-25-15-1798230598148",
   "date": "2026-12-25",
   "title": "به‌کارگیری ۱۰ هزار عامل هوش مصنوعی برای بازرسی ایمنی توسط استارتاپ سان‌فرانسیسکویی",

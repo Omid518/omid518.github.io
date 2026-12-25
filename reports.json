@@ -1,8 +1,80 @@
-[{"id":"nines","title":"ربات‌هایی برای کار داخل دیتاسنترها","date":"2026-12-25","stage":"استارتاپ نوپا (YC F2026)",
-"what":"Nines، تیمی دونفره در سن‌فرانسیسکو، ربات‌های خودمختار برای دیتاسنتر و مدل‌های گرداننده‌ی آن‌ها را می‌سازد.",
-"why":"به گفته‌ی شرکت، با وجود رشد زیرساخت هوش مصنوعی، کار فیزیکی داخل دیتاسنترها هنوز دستی است.",
-"risk":"نظر ما: سخت‌افزار گران و کند پیش می‌رود، خطای ربات پرهزینه است و تیم بسیار کوچک است.",
-"dev":"چنین محصولی احتمالاً به داشبورد نظارت، مدیریت وظایف، داده‌ی لحظه‌ای و ثبت خطا نیاز دارد.",
-"task":"داشبوردی بسازید که وضعیت سه ربات خیالی را با WebSocket زنده نشان دهد و هنگام خطا هشدار بدهد.",
-"check":"بر پایه‌ی فهرست YC و معرفی خود شرکت. عملکرد محصول مستقل بررسی نشده است.",
-"source":"https://www.ycombinator.com/companies/industry/industrials/san-francisco-bay-area"}]
+[
+ {
+  "id": "2026-12-25-15-1798230598148",
+  "date": "2026-12-25",
+  "title": "به‌کارگیری ۱۰ هزار عامل هوش مصنوعی برای بازرسی ایمنی توسط استارتاپ سان‌فرانسیسکویی",
+  "stage": "نامشخص",
+  "what": "استفاده از ناوگانی متشکل از ۱۰ هزار عامل خودمختار هوش مصنوعی برای انجام بازرسی‌های ایمنی که منجر به کشف تصادفی محموله ممنوعه تراشه‌های انویدیا در چین شد.",
+  "why": "افزایش مقیاس بازرسی‌های خودکار در زنجیره تأمین جهانی با استفاده از هوش مصنوعی.",
+  "risk": "خطر مواجهه با مسائل ژئوپلیتیک و امنیت ملی به دلیل نفوذ ناخواسته عوامل هوش مصنوعی به بازارهای غیرمجاز.",
+  "dev": "توسعه‌دهندگان باید روی معماری سیستم‌های چندعاملی (Multi-Agent Systems) و کنترل خودکار نظارت متمرکز شوند.",
+  "task": "طراحی پروتکل‌های ایمنی برای جلوگیری از اقدامات ناخواسته عوامل هوش مصنوعی در محیط‌های حساس بین‌المللی.",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNS29YaFFzWnhSLVpweXk3bld5c1ItQk1yMXBwZ0tqOGphNXhTS01vZC1QUnNhZTFZSGViSkpQZzNEaHdvZV9sand2SS1PTHF6UG9kcWZSZ1g3ZXp2SnJZQXdsVFc2azdzRk5zbUhMdks2NjRVX1N3d1dfNzd5SkpCdHJVUjBQRENjMTFlWHhDbnBPcmFXZWlhcnRlX3AtZGhDZDNHV3o3OUNtb3pEYjlYVzR1bzUxd0dWVDJ5TFN1MGdPS3doUnBPRmxQdU93OHgxRnpOdE5ZNnhUd3NUcmJiMEFfSExjRkhVY01IQ0F4RFU3bW1UYVhGb3drZndqRGRtaVZ1SWZpblk4YnR4b0VYaERMd0MyczlyaXhrSUpKVXplbnZPT0xzTlhyS3VOU3JkRXByRXJrcGQ5ZDEzRk5OVXlqME5qX1M3cVk4ODFLeVjSAdYCQVVfeXFMUExPcHhZeVhkZ1dUeXl5YTExZ0llY25xWi16SEpDYVNQOUtRTWdGRUpJMm0yVVlaNmpmNlAtTmpMTl9mUWRRd3dWcy1kX29aZFpicVB2b1VRWVkzNUhjNlctN3Q0Mm9mckdidDdwUzJ4MHpYVXZDQUdwTDRhMV9KTDBncy1pNFVpT2MwNl95andPUVRkR0ZlTkdHUElMXzlFdGF5QW9uaDNVc19kZllzeHZxU0pWQy1wVkhnc3NEQXppMlV5eDhXbXhKRUZOV21DT1JGajhKYjZtYVhOb3pDZEdiWkhEcmwySWVXbjlnZHB1SWRPZ29pMEFtNGlyYzUzWXEtV2hQcXNCMVhFQ25GU3Y4X3U1TmNGSzdkZXlmSjF6cS1CVGFEblQ2MS12TTkxOGtTaUs1SHM5akNUZnVreDR1Q1BhZTJRaHZCR211elFhbUZnUUN3?oc=5"
+ },
+ {
+  "id": "2026-12-25-26-1798230598148",
+  "date": "2026-12-25",
+  "title": "تأسیسات رباتیک سان‌خوزه با ۴۰۰ ربات انسان‌نما",
+  "stage": "در حال ساخت",
+  "what": "احداث یک مرکز تولیدی در سان‌خوزه که در آن ۴۰۰ ربات انسان‌نما به صورت شبانه‌روزی مشغول به کار هستند.",
+  "why": "به‌کارگیری اتوماسیون تمام‌عیار برای جایگزینی نیروی کار انسانی در خطوط تولید پیچیده.",
+  "risk": "چالش‌های فنی در هماهنگی حرکت ۴۰۰ ربات و هزینه‌های بالای نگهداری سخت‌افزاری.",
+  "dev": "نیاز به تخصص در سیستم‌های توزیع‌شده، لبه (Edge Computing) و رباتیک پیشرفته برای مدیریت هم‌زمان ناوگان رباتیک.",
+  "task": "بهینه‌سازی الگوریتم‌های حرکت برای کاهش تصادفات در محیط‌های کاری مشترک بین ربات و انسان.",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcGdFbVEzczN6ZG9BcGdzVWdDa0o2ZHQ4bWZKcW93MXgtQTlaNk9KVVFkTHd6TlF2TXZhQ0gxcFRXS1FCdlF4blFNX0lCRG1mMVNsOGpYWU5RdjFycXVMeU5FdUx6SU05cUs2dUNiNkQ0czdqWWhWWHlqM0MtSV9ocnF4amtPR3pQWUkxcy1tWHhPYWdUUUE?oc=5"
+ },
+ {
+  "id": "2026-12-25-28-1798230598148",
+  "date": "2026-12-25",
+  "title": "رقابت Zoox با Waymo در سان‌فرانسیسکو",
+  "stage": "توسعه عملیاتی",
+  "what": "آماده‌سازی استارتاپ Zoox برای راه‌اندازی ناوگان تاکسی‌های رباتیک (Robotaxis) در سان‌فرانسیسکو تا سال ۲۰۲۷.",
+  "why": "تسلط بر بازار حمل‌ونقل شهری خودران و رقابت مستقیم با پیشگامان این حوزه.",
+  "risk": "موانع رگولاتوری سخت‌گیرانه در سان‌فرانسیسکو و احتمال بروز حوادث ترافیکی در محیط‌های متراکم شهری.",
+  "dev": "تمرکز بر الگوریتم‌های دید کامپیوتری و یادگیری ماشین برای هدایت ایمن در ترافیک شهری.",
+  "task": "تست استرس سیستم‌های ناوبری در شرایط آب‌وهوایی نامناسب و موقعیت‌های غیرقابل پیش‌بینی جاده‌ای.",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN0JfeFF1Q3V4cEZlYVlpRHFyYjVUN2hSMXNkOFg4YjEtclVXeGc3RXlPWmhPd0JXU21HUUd6QmFOdUwyQlpFcmtWN19acklYZFpxOG9lbW9zSnJnd09Sc3NScEJCUDIzN1VVdk1CRVctU09FVy1sbmF3QmlJMmRvaW11bUI4RW54cUEwZjNFQnAydnBwVWFLaVNYcUpRRUREVDd5TEV3?oc=5"
+ },
+ {
+  "id": "2026-12-25-29-1798230598148",
+  "date": "2026-12-25",
+  "title": "توسعه نیروی کار Foundry Robotics با سرمایه‌گذاری ۴۰ میلیون دلاری",
+  "stage": "توسعه",
+  "what": "دریافت ۴۰ میلیون دلار سرمایه برای دو برابر کردن ظرفیت نیروی کار در حوزه رباتیک صنعتی.",
+  "why": "افزایش توان رقابتی در بازار سخت‌افزارهای خودمختار و تأمین تقاضای صنایع اتوماسیون.",
+  "risk": "فشار برای بازگشت سرمایه در بازارهای سخت‌افزاری که به شدت به مقیاس تولید وابسته‌اند.",
+  "dev": "نیاز به مهندسان مکانیک و هوش مصنوعی برای یکپارچه‌سازی نرم‌افزار در سیستم‌های سخت‌افزاری سنگین.",
+  "task": "مقیاس‌پذیری زیرساخت‌های تولیدی و استخدام متخصصین برای حفظ سرعت توسعه محصول.",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb3QwOGhIYmo2cHpxNWhZTWtOcVZTeldGZUp3QkFuZGQyYTBDUXo2ZDVTR2JXMVVEN2F2akh0Wm5QNGNIUWgxWW5XTWc1RDc2aFB4NDhCMU9SeF9sVmlyTUt3ZlRfTmlZN3hHVTItaGVoRUw2bnlUZjdBb2R5MGxGdWt4WTl6R0xhN2h6TFptXzNBODFtQ1lfMnRhQVZvYnJjRnNpaERMOA?oc=5"
+ },
+ {
+  "id": "2026-12-25-14-1798230598148",
+  "date": "2026-12-25",
+  "title": "تلفیق طالع‌بینی و هوش مصنوعی در OpenAI",
+  "stage": "توسعه",
+  "what": "استفاده OpenAI از فردی برای خواندن نشانه‌های ستاره‌ای (Astrology) کارمندان به منظور بررسی ابعاد وجودی هوش مصنوعی.",
+  "why": "جستجو برای درک مفاهیم هستی‌شناختی در هوش مصنوعی فراتر از منطق دودویی.",
+  "risk": "خدشه‌دار شدن اعتبار فنی شرکت نزد متخصصان برجسته و کاهش تمرکز بر توسعه علمی.",
+  "dev": "بررسی تداخل مدل‌های زبانی با مفاهیم غیرساختاری و ذهنی (Subjective) در فرآیندهای فکری کارکنان.",
+  "task": "تفکیک داده‌های تحلیلی از باورهای شخصی در فرهنگ سازمانی شرکت‌های تکنولوژی‌محور.",
+  "check": "نوشته‌ی خودکار هوش مصنوعی از خلاصه‌ی خبر؛ بازبینی انسانی نشده است.",
+  "source": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPcnQyaEdkZVNSRjZEdTVERE1ZOEVYWTUzcW9zVmpYakhVR01aUDlkR1lCeW1xdGZpWUFQQkRhVWNQRGVlU0dDeXZpdksxOHZDVFJCZjlBYXBibThVRUYtdmYtQmR2Nkt3Sm8zWk5uRmRpLXhRUnVQS3ZLdl9iVjJ3bXVJZUYwRUtRTTM3b3RSYVM5eGVDcWZ6QjRaTi1yUVg5SHk5bUhya0VJWlJydDdyOGtjbjdaXzNnbTQzMjNPQzdBQk9wV3Q5N0lYN1J1RnJUMlp4NkpJQWxFVUFqWHpaTW4zb1Y1d3k4bkhMblN1QmVUUW9PT0Z2VUdrN0dHaXVQMXphcVlIMXIwdkNYZVR2YUl0QWpRLU1TQmREYXBITVEtZks1NFNlOG1EUGl6RlBYZ2V2VVNmYVJMV2o0bVNiadIBxgJBVV95cUxNcWtPTC05N3FYdEVrYXc2RUlZZjdrX0RoRUJpTk9lZVRSYmU3Zl96ZTdYOUJKWHRRdkRnZEd2OW5hOGMyZjFrcHZLWG8xRHc0TndrdkNvM2VBUEEwTW9CVzRJQ0xyRlpyeG8zSUhnUkh2bXd5bTdmN2U2a2VqZ2EwYWlEUFdYeU1nY2dUaEFfQWkyVFJ5dnNpZXNZNlVoSXpBbTZ5ZU1lVmd5UENmc29MTm0wVkoyMTJ0eFlPZVFxeVFuSF9HbDdDM3VFWG9CX1hJU0dxek1iT2RFSGFReXNlYS1ZY3ByMWlVb3ctcWgwc08wai1oSENjUFlkaDVsaGViX2FQZVY1MXh2R2xBMVhJTkxuS0hqaExvOWE3NFFhTDBDUjlvMW45TVE1S2pxWG9EUTJNNGFaWFpIenMxMkgwV2JhUW9Mdw?oc=5"
+ },
+ {
+  "id": "nines",
+  "title": "ربات‌هایی برای کار داخل دیتاسنترها",
+  "date": "2026-12-25",
+  "stage": "استارتاپ نوپا (YC F2026)",
+  "what": "Nines، تیمی دونفره در سن‌فرانسیسکو، ربات‌های خودمختار برای دیتاسنتر و مدل‌های گرداننده‌ی آن‌ها را می‌سازد.",
+  "why": "به گفته‌ی شرکت، با وجود رشد زیرساخت هوش مصنوعی، کار فیزیکی داخل دیتاسنترها هنوز دستی است.",
+  "risk": "نظر ما: سخت‌افزار گران و کند پیش می‌رود، خطای ربات پرهزینه است و تیم بسیار کوچک است.",
+  "dev": "چنین محصولی احتمالاً به داشبورد نظارت، مدیریت وظایف، داده‌ی لحظه‌ای و ثبت خطا نیاز دارد.",
+  "task": "داشبوردی بسازید که وضعیت سه ربات خیالی را با WebSocket زنده نشان دهد و هنگام خطا هشدار بدهد.",
+  "check": "بر پایه‌ی فهرست YC و معرفی خود شرکت. عملکرد محصول مستقل بررسی نشده است.",
+  "source": "https://www.ycombinator.com/companies/industry/industrials/san-francisco-bay-area"
+ }
+]
